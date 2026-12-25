@@ -42,7 +42,7 @@ Hi, I'm Samiksha. I'm a computer science student interested in the engineering b
 </p>
 
 <p align="center">
-  <a href="https://github.com/samikshasinghh"><img src="https://github-profile-trophy.vercel.app/?username=samikshasinnghh&amp;theme=dracula&amp;no_frame=true&amp;no_bg=true&amp;column=3&amp;margin_w=8&amp;margin_h=8" alt="GitHub trophies" /></a>
+  <a href="https://github.com/samikshasinnghh"><img src="https://github-profile-trophy.vercel.app/?username=samikshasinnghh&amp;theme=dracula&amp;no_frame=true&amp;no_bg=true&amp;column=3&amp;margin_w=8&amp;margin_h=8" alt="GitHub trophies" /></a>
 </p>
 
 ## Personal Growth
@@ -51,6 +51,6 @@ Hi, I'm Samiksha. I'm a computer science student interested in the engineering b
 
 ## Connect With Me
 
-[GitHub](https://github.com/samikshasinghh) · [LinkedIn](https://www.linkedin.com/in/samiksha-singh-b0520932b/) · [LeetCode](https://leetcode.com/u/samikshasinnghh/) · [Take U Forward](https://takeuforward.org/profile/samikshasinnghh)
+[GitHub](https://github.com/samikshasinnghh) · [LinkedIn](https://www.linkedin.com/in/samiksha-singh-b0520932b/) · [LeetCode](https://leetcode.com/u/samikshasinnghh/) · [Take U Forward](https://takeuforward.org/profile/samikshasinnghh)
 
 <!-- Personal profile URLs for LinkedIn, LeetCode and Take U Forward were not verified; no guessed links are included. -->
