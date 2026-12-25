@@ -34,15 +34,15 @@ Hi, I'm Samiksha. I'm a computer science student interested in the engineering b
 </p>
 
 <p align="center">
-  <a href="https://github.com/samikshasinnghh"><img src="https://streak-stats.demolab.com/?user=samikshasinghh&amp;background=160D25&amp;border=553477&amp;stroke=553477&amp;ring=C084FC&amp;fire=D8B4FE&amp;currStreakNum=E9D5FF&amp;sideNums=E9D5FF&amp;currStreakLabel=D8B4FE&amp;sideLabels=D8B4FE&amp;dates=BFA5D8&amp;border_radius=12" alt="Contribution streak" /></a>
+  <a href="https://github.com/samikshasinnghh"><img src="https://streak-stats.demolab.com/?user=samikshasinnghh&amp;background=160D25&amp;border=553477&amp;stroke=553477&amp;ring=C084FC&amp;fire=D8B4FE&amp;currStreakNum=E9D5FF&amp;sideNums=E9D5FF&amp;currStreakLabel=D8B4FE&amp;sideLabels=D8B4FE&amp;dates=BFA5D8&amp;border_radius=12" alt="Contribution streak" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/samikshasinnghh"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=samikshasinghh&amp;bg_color=0%2C160D25%2C29163F&amp;title_color=D8B4FE&amp;text_color=E9D5FF&amp;icon_color=C084FC&amp;border_color=553477&amp;border_radius=12&amp;layout=compact&amp;hide_progress=true&amp;langs_count=8" alt="Most-used languages" /></a>
+  <a href="https://github.com/samikshasinnghh"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=samikshasinnghh&amp;bg_color=0%2C160D25%2C29163F&amp;title_color=D8B4FE&amp;text_color=E9D5FF&amp;icon_color=C084FC&amp;border_color=553477&amp;border_radius=12&amp;layout=compact&amp;hide_progress=true&amp;langs_count=8" alt="Most-used languages" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/samikshasinghh"><img src="https://github-profile-trophy.vercel.app/?username=samikshasinghh&amp;theme=dracula&amp;no_frame=true&amp;no_bg=true&amp;column=3&amp;margin_w=8&amp;margin_h=8" alt="GitHub trophies" /></a>
+  <a href="https://github.com/samikshasinghh"><img src="https://github-profile-trophy.vercel.app/?username=samikshasinnghh&amp;theme=dracula&amp;no_frame=true&amp;no_bg=true&amp;column=3&amp;margin_w=8&amp;margin_h=8" alt="GitHub trophies" /></a>
 </p>
 
 ## Personal Growth
