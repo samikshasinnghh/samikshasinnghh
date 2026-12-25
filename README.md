@@ -30,7 +30,7 @@ Hi, I'm Samiksha. I'm a computer science student interested in the engineering b
 ## GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/samikshasinnghh"><img src="https://github-stats-extended.vercel.app/api?username=samikshasinghh&amp;bg_color=0%2C160D25%2C29163F&amp;title_color=D8B4FE&amp;text_color=E9D5FF&amp;icon_color=C084FC&amp;border_color=553477&amp;border_radius=12&amp;show_icons=true&amp;hide_rank=true" alt="GitHub statistics" /></a>
+  <a href="https://github.com/samikshasinnghh"><img src="https://github-stats-extended.vercel.app/api?username=samikshasinnghh&amp;bg_color=0%2C160D25%2C29163F&amp;title_color=D8B4FE&amp;text_color=E9D5FF&amp;icon_color=C084FC&amp;border_color=553477&amp;border_radius=12&amp;show_icons=true&amp;hide_rank=true" alt="GitHub statistics" /></a>
 </p>
 
 <p align="center">
